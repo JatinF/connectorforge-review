@@ -25,3 +25,7 @@ A connector change is reviewed in https://github.com/JatinF/connectorforge. This
 ## Developer console
 
 The Next.js console lives in `apps/developer-console`. It calls the separate ConnectorForge API at https://github.com/JatinF/connectorforge. Setup, screenshots, and limitations are in `apps/developer-console/README.md`.
+
+## License
+
+MIT. Copyright 2026 Jatinder Singh. See [LICENSE](LICENSE).
