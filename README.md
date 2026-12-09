@@ -24,6 +24,8 @@ A connector change is reviewed in https://github.com/JatinF/connectorforge. This
 
 ## Developer console
 
+![ConnectorForge Review: the plugin marketplace and its three skills, and the developer console chain from browser to Next.js route handlers, the ConnectorForge API and in-memory SQLite.](docs/diagrams/sketch-architecture.svg)
+
 The Next.js console lives in `apps/developer-console`. It calls the separate ConnectorForge API at https://github.com/JatinF/connectorforge. Setup, screenshots, and limitations are in `apps/developer-console/README.md`.
 
 ## License

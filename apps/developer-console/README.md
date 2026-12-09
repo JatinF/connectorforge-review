@@ -36,18 +36,7 @@ If the API process is down, the page reports that `CONNECTORFORGE_API_URL` did n
 
 ## Architecture
 
-```mermaid
-flowchart LR
-  browser[Browser]
-  routes[Next.js route handlers]
-  fastapi[ConnectorForge FastAPI]
-  memstore[In-memory SQLite]
-  evidence[Copied eval artifact]
-  browser --> routes
-  routes --> fastapi
-  fastapi --> memstore
-  routes --> evidence
-```
+![ConnectorForge Review: the plugin marketplace and its three skills, and the developer console chain from browser to Next.js route handlers, the ConnectorForge API and in-memory SQLite.](../../docs/diagrams/sketch-architecture.svg)
 
 The browser calls only the Next.js route handlers in `app/api`. Those handlers read the session, call the FastAPI process, and redirect back with a notice or the API error message. Forms are server-rendered posts. A client JavaScript bundle is not required for the flows.
 
